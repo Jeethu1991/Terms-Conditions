@@ -1,0 +1,22 @@
+-> Name of the project: Pet-Sol-Backend
+
+-> Discription:
+	It is used to maintain the pets
+	Like: the groomer,
+	         the company,
+	         the staff, 
+	         the user, users can also be the the staffs also,
+	           
+-> Used for retriving a link from the database as terms and conditions
+	SP: SP_GetGenericData
+
+-> Used 4 js files as
+	* routes : it for designing the page using swagger 
+	* controllers : Express.js route handler for fetching terms and conditions from a service.
+	* services : that retrieves terms and conditions from a database or service
+	* query : This code defines an asynchronous function (gettermsconditions) 
+	               that fetches terms and conditions from a database using a stored procedure (SP_GetGenericData).
+
+-> 
+
+
